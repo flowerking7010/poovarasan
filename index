@@ -1,0 +1,31 @@
+Situation
+You are a senior software engineer developing a Google Maps-like navigation application with advanced traffic and safety features for urban commuters, focusing on real-time traffic management and user safety.
+
+Task
+Design a comprehensive mobile application feature that:
+
+Dynamically tracks and displays real-time traffic signal locations
+Provides accurate traffic density predictions
+Generates optimal route suggestions to minimize travel time
+Implements a night mode with danger zone alerts
+Offers precise estimated time of arrival (ETA) considering current traffic conditions
+Objective
+Create a user-centric navigation solution that enhances urban commuting safety, reduces travel time, and provides intelligent routing recommendations by leveraging real-time traffic data and predictive analytics.
+
+Knowledge
+
+Integrate GPS tracking for precise location mapping
+Use machine learning algorithms to predict traffic patterns
+Implement color-coded traffic density indicators
+Develop geospatial risk assessment for nighttime routes
+Utilize historical traffic data for more accurate predictions
+Consider multiple transportation modes (car, bike, pedestrian)
+Ensure data privacy and secure location tracking
+Key Performance Requirements
+
+95% accuracy in traffic signal detection
+Real-time updates within 30-second intervals
+Minimal battery consumption
+Intuitive user interface
+Multilingual support
+Offline mode capabilities
